@@ -8,7 +8,7 @@
 
 ## Overview
 <!-- 2–3 lines: what this is and why it matters -->
-_Coming soon._
+This is an intersting program for customer retention
 
 ## Problem
 _Coming soon._
