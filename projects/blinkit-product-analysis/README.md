@@ -2,36 +2,84 @@
 
 # Blinkit Product Analysis
 
-**Product Analysis** · Quick-commerce journeys and metrics
+**Product Analysis** · A retention and revenue strategy for Blinkit
+
+> **In one line:** Blinkit wins on speed but feels transactional. This analysis proposes smart reordering, personalised offers and a better-value subscription to bring customers back more often and with bigger carts.
 
 ---
 
-## Overview
-<!-- 2–3 lines: what this is and why it matters -->
-_Coming soon._
+## At a glance
+
+| | |
+|---|---|
+| **Product** | Blinkit, quick commerce with 10–20 minute delivery, India |
+| **Goal** | Improve customer retention and average order value (AOV) |
+| **Research** | 10 user interviews and competitor benchmarking |
+| **Methods** | Personas, user journey mapping, MoSCoW, wireframes, clickable prototype |
 
 ## Problem
-_Coming soon._
 
-## My Approach
-_Coming soon._
+Blinkit leads Indian quick commerce with about 45% market share, yet it trails its closest rivals on loyalty and basket size:
 
-## Key Insights & Recommendations
-_Coming soon._
+| | Blinkit | Zepto | Swiggy Instamart |
+|---|---|---|---|
+| **Customer retention** | ~45% | ~60–65% (est.) | ~55–60% (est.) |
+| **Average order value** | ₹460 | ₹607 | ₹540–560 |
+| **Subscription** | Basic | Zepto Pass, Super Saver | Swiggy One |
 
-## Impact
-_Coming soon._
+**Problem statement:** Blinkit's efficient but transactional experience lacks the personalisation and perceived value needed to drive satisfaction, repeat orders and larger carts.
+
+## What users told me
+
+| Segment | What I heard | What it means |
+|---|---|---|
+| **Homemakers** (30–45), 3 users | "I prepare a monthly list – would love if Blinkit just added them to my cart." | Recurring lists should build themselves |
+| **Students** (18–25), 4 users | "I love ordering snacks at night, but delivery fee kills the vibe for small orders." | Fees discourage small, frequent orders |
+| **Working professionals** (25–35), 3 users | "I usually order the same 10–15 items – why not show them upfront?" | Personalisation should start with past orders |
+
+## Where the journey breaks
+
+| Stage | Pain point | Opportunity |
+|---|---|---|
+| Discovery | Looks costlier than Zepto | Value packs and curated combos |
+| Consideration | No visible item-level discounts | Strike-through prices and a "You saved" indicator |
+| Cart building | No bundled suggestions | "Frequently bought together" and free-delivery nudges |
+| Abandonment | No reminder or follow-up | Timed cart nudges with a small incentive |
+| Checkout | Delivery fee even on high-value carts | Flexible delivery tiers and cart-based rewards |
+| Post-purchase | Nothing memorable | Samples, cashback and referral bonuses |
+
+## What I prioritised (MoSCoW)
+
+| Priority | Features |
+|---|---|
+| **Must have** | Smart reordering, personalised offer engine, Blinkit Pass subscription, abandoned-cart coupons |
+| **Should have** | Frequently bought together, theme-based collections |
+| **Could have** | List upload and cart builder, interactive search filters |
+| **Won't have (for now)** | Buy now pay later, flexible slots for bulk orders, gamified streaks |
+
+The must-haves map directly to the interviews: reorder in one tap, see offers on items you already buy, and stop paying for delivery on every small order.
+
+## The solution
+
+- **Smart Reorder:** predicts when weekly essentials are due and adds them all in one tap.
+- **Just for You:** offers based on the customer's own segment and favourites.
+- **Blinkit Pass:** a low-cost membership with free delivery and member-only deals.
+- **Smarter checkout:** relevant add-ons shown just before payment.
+
+## Metrics I would track
+
+- **Retention:** repeat purchase rate and orders per user per month
+- **Revenue:** average order value and Blinkit Pass adoption
+- **Feature health:** smart reorder usage and abandoned-cart recovery rate
+- **Guardrails:** discount cost per order and delivery cost per order
 
 ## Documents & Resources
 
 | Document | Format | Link |
 |---|---|---|
-| Presentation | PPT / PDF | _Coming soon_ |
+| Full presentation | PPTX | [Open](Blinkit%20.pptx) |
+| Clickable prototype | Web, best viewed on mobile | [Open](https://blinkit-smart-flow.lovable.app) |
 
-<!--
-HOW TO ADD YOUR FILES
-1. Open this folder on GitHub, click "Add file" -> "Upload files", and upload your PPT / PDF.
-2. Replace "_Coming soon_" in the table with a link to the file, e.g. [View](My%20Deck.pdf)
-   (use %20 for spaces in file names).
-3. Replace each "_Coming soon._" above with your content.
--->
+---
+
+<sub>Independent case study. Market and competitor figures are estimates from public sources cited in the presentation (2024–25). Not affiliated with Blinkit.</sub>
