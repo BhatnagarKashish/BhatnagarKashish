@@ -4,34 +4,38 @@
 
 **Learnings** · Cloud concepts for product managers
 
+> **In one line:** Cloud choices shape a product's cost, speed and reliability, so it helps when the PM can follow the conversation.
+
 ---
 
 ## Overview
-<!-- 2–3 lines: what this is and why it matters -->
-_Coming soon._
 
-## Problem
-_Coming soon._
+This page covers the AWS building blocks a product manager is most likely to hear about, explained without assuming an engineering background.
 
-## My Approach
-_Coming soon._
+## The building blocks
 
-## Key Insights & Recommendations
-_Coming soon._
-
-## Impact
-_Coming soon._
-
-## Documents & Resources
-
-| Document | Format | Link |
+| Need | AWS service | In plain words |
 |---|---|---|
-| Presentation | PPT / PDF | _Coming soon_ |
+| Run an application | **EC2** | A virtual server you rent and manage |
+| Run code on demand | **Lambda** | Runs only when something triggers it, with no server to manage |
+| Store files | **S3** | Storage for images, documents and backups |
+| Store structured data | **RDS** | A managed relational database |
+| Store data at large scale | **DynamoDB** | A managed NoSQL database built for fast lookups |
+| Deliver content quickly | **CloudFront** | Serves content from a location near the user |
+| Control access | **IAM** | Decides who can do what |
+| Use AI models | **Bedrock** | Access to foundation models through an API |
 
-<!--
-HOW TO ADD YOUR FILES
-1. Open this folder on GitHub, click "Add file" -> "Upload files", and upload your PPT / PDF.
-2. Replace "_Coming soon_" in the table with a link to the file, e.g. [View](My%20Deck.pdf)
-   (use %20 for spaces in file names).
-3. Replace each "_Coming soon._" above with your content.
--->
+## Ideas worth knowing
+
+- **Regions and Availability Zones:** running in more than one zone keeps a product available if one fails.
+- **Scaling:** capacity can grow and shrink with demand, so plan for the peak without always paying for it.
+- **Shared responsibility:** AWS secures the cloud itself, and you secure what you put in it.
+- **Pay for what you use:** a design choice is also a cost choice.
+
+## Questions a PM can ask
+
+1. What happens to users if this service goes down?
+2. How does the cost change if usage grows ten times?
+3. Where is customer data stored, and who can access it?
+
+<!-- Kashish: add your AWS learnings, notes and documents below this line -->
