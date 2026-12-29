@@ -4,34 +4,38 @@
 
 **Domain** · Enterprise insurance platforms
 
+> **In one line:** Insurance is a promise the customer hopes never to use, so the product has to earn trust long before a claim and prove it during one.
+
 ---
 
 ## Overview
-<!-- 2–3 lines: what this is and why it matters -->
-_Coming soon._
 
-## Problem
-_Coming soon._
+Insurance platforms support a customer from the first quote to the final claim. The journeys are long, the rules are strict and the language is often unfamiliar. Good product work makes that complexity easier to understand without hiding anything important.
 
-## My Approach
-_Coming soon._
+## The policy journey
 
-## Key Insights & Recommendations
-_Coming soon._
+~~~mermaid
+flowchart LR
+    A[Quote] --> B[Underwriting]
+    B --> C[Policy issued]
+    C --> D[Service and changes]
+    D --> E[Renewal]
+    D --> F[Claim]
+~~~
 
-## Impact
-_Coming soon._
-
-## Documents & Resources
-
-| Document | Format | Link |
+| Stage | What it means | What customers need |
 |---|---|---|
-| Presentation | PPT / PDF | _Coming soon_ |
+| **Quote** | An estimated price for the cover | A clear view of what is and isn't included |
+| **Underwriting** | The insurer assesses the risk | To know why information is being asked for |
+| **Servicing** | Updating details during the policy | Simple self-service |
+| **Renewal** | Continuing the cover | Early notice of any change in price |
+| **Claim** | Asking the insurer to pay | Status updates and a clear next step |
 
-<!--
-HOW TO ADD YOUR FILES
-1. Open this folder on GitHub, click "Add file" -> "Upload files", and upload your PPT / PDF.
-2. Replace "_Coming soon_" in the table with a link to the file, e.g. [View](My%20Deck.pdf)
-   (use %20 for spaces in file names).
-3. Replace each "_Coming soon._" above with your content.
--->
+## What a PM watches
+
+- **Quote-to-policy conversion**, and where people drop out
+- **Renewal rate**, the clearest sign of long-term trust
+- **Claim turnaround time**, the moment the promise is tested
+- **Loss ratio**, the share of premiums paid out in claims
+
+<!-- Kashish: add your insurance work, learnings and documents below this line -->
