@@ -9,7 +9,7 @@
 const W = 1280, H = 400, LOOP = 6.0;           // seconds per seamless loop
 const c = document.getElementById('c'), x = c.getContext('2d');
 
-const KEYWORDS = ['AI Product Strategy','GenAI & Agentic Workflows','Prompt Engineering','Stakeholder Management','Agile Delivery'];
+const KEYWORDS = ['Program Governance','Stakeholder Management','Agile Delivery','Product Discovery','Cloud Modernization'];
 
 // deterministic pseudo-random
 let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
@@ -47,9 +47,9 @@ function draw(t) {                // t in [0, LOOP)
   x.fillStyle = '#f0f6fc'; x.font = '700 64px "Inter Display", Inter';
   x.fillText('Kashish Bhatnagar', 98, 166);
   x.fillStyle = '#a5b4fc'; x.font = '600 24px Inter';
-  x.fillText('AI Product Manager', 100, 206);
+  x.fillText('Program Manager', 100, 206);
   x.fillStyle = '#c9d1d9'; x.font = '400 19px Inter';
-  x.fillText('Enterprise platforms for Consumer Loyalty & Insurance', 100, 236);
+  x.fillText('Enterprise Platforms  |  Cross-Functional Delivery', 100, 236);
 
   // ---- keyword chips, one highlighted at a time ----
   const active = Math.floor(p * KEYWORDS.length) % KEYWORDS.length;
