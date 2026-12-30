@@ -2,19 +2,19 @@
 
 # Technical Product Learnings
 
-**Learnings** · Engineering concepts behind good PM calls
+**Learnings** · Engineering concepts behind better delivery decisions
 
-> **In one line:** A product manager doesn't need to write production code, but does need to know enough to ask the right question before a decision becomes expensive.
+> **In one line:** You don't need to write production code to work on a technical product, but you do need to know enough to ask the right question before a decision becomes expensive.
 
 ---
 
 ## Overview
 
-These are the technical concepts that come up most often in product work, each paired with the question it helps a PM ask.
+These are the technical concepts that come up most often in product work, each paired with a question worth asking.
 
 ## Core concepts
 
-| Concept | In plain words | The PM question |
+| Concept | In plain words | Question to ask |
 |---|---|---|
 | **API** | A contract for how two systems talk | What happens to our users if this API is slow or down? |
 | **Synchronous vs asynchronous** | Wait for the answer, or carry on and get told later | Does the user need this result right now? |
@@ -27,7 +27,7 @@ These are the technical concepts that come up most often in product work, each p
 
 ## Concepts for AI products
 
-| Concept | In plain words | The PM question |
+| Concept | In plain words | Question to ask |
 |---|---|---|
 | **LLM** | A model that generates text from patterns it has learned | Is a confident wrong answer acceptable here? |
 | **RAG** | Giving the model relevant documents before it answers | Are our source documents accurate and current? |
@@ -45,4 +45,4 @@ These are the technical concepts that come up most often in product work, each p
 
 ## The main lesson
 
-Most technical decisions are trade-offs between speed, cost, quality and risk. Engineering can explain the options, and the PM's job is to bring the customer and business context that makes one of them right.
+Most technical decisions are trade-offs between speed, cost, quality and risk. Engineering can explain the options, and the program and product side brings the customer and business context that makes one of them right.
