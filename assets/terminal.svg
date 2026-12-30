@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="264" viewBox="0 0 720 264" role="img" aria-label="Terminal: whoami — Kashish Bhatnagar, AI-native Product Manager">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="264" viewBox="0 0 720 264" role="img" aria-label="Terminal: whoami — Kashish Bhatnagar, Program Manager">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#14122b"/>
@@ -32,7 +32,7 @@
   <text x="360" y="29" text-anchor="middle" class="t d" style="font-size:12px">kashish@product ~ zsh</text>
 
   <g clip-path="url(#c1)"><text x="24" y="70" class="t"><tspan class="p">$ </tspan>whoami</text></g>
-  <g clip-path="url(#c2)"><text x="24" y="94" class="t"><tspan class="k">→ </tspan>Kashish Bhatnagar <tspan class="d">·</tspan> <tspan class="b">AI-native Product Manager</tspan></text></g>
+  <g clip-path="url(#c2)"><text x="24" y="94" class="t"><tspan class="k">→ </tspan>Kashish Bhatnagar <tspan class="d">·</tspan> <tspan class="b">Program Manager</tspan></text></g>
 
   <g clip-path="url(#c3)"><text x="24" y="130" class="t"><tspan class="p">$ </tspan>cat focus.txt</text></g>
   <g clip-path="url(#c4)"><text x="24" y="154" class="t"><tspan class="k">→ </tspan>LLM orchestration · agentic workflows · RAG/CAG · MCP</text></g>
