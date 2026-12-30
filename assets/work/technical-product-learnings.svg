@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="150" viewBox="0 0 440 150" role="img" aria-label="Technical Product Learnings — Engineering concepts behind good PM calls">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="150" viewBox="0 0 440 150" role="img" aria-label="Technical Product Learnings — Engineering concepts for delivery decisions">
 <defs><linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbbf24" stop-opacity="0"/><stop offset="0.5" stop-color="#fbbf24" stop-opacity="0.9"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></linearGradient>
 <clipPath id="r"><rect x="0.5" y="0.5" width="439" height="149" rx="12"/></clipPath></defs>
 <style>.f{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.num{font:600 13px ui-monospace,Menlo,Consolas,monospace;fill:#6e7681}</style>
@@ -9,7 +9,7 @@
 <text x="65.5" y="37" text-anchor="middle" class="f" font-size="10.5" font-weight="700" letter-spacing="1" fill="#fbbf24">LEARNINGS</text>
 <text x="418" y="38" text-anchor="end" class="num">11</text>
 <text x="22" y="82" class="f" font-size="21" font-weight="700" fill="#f0f6fc">Technical Product Learnings</text>
-<text x="22" y="106" class="f" font-size="14" fill="#8b949e">Engineering concepts behind good PM calls</text>
+<text x="22" y="106" class="f" font-size="14" fill="#8b949e">Engineering concepts for delivery decisions</text>
 <text x="22" y="132" class="f" font-size="12.5" font-weight="600" fill="#fbbf24">Open project</text>
 <path d="M107 128 h10 m-4 -4 l4 4 l-4 4" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0" dur="1.8s" repeatCount="indefinite"/></path>
 </svg>
