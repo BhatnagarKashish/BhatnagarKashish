@@ -2,15 +2,15 @@
 
 # AWS Key Learnings
 
-**Learnings** · Cloud concepts for product managers
+**Learnings** · Cloud basics for program and product work
 
-> **In one line:** Cloud choices shape a product's cost, speed and reliability, so it helps when the PM can follow the conversation.
+> **In one line:** Cloud choices shape a product's cost, speed and reliability, so it helps when everyone on the delivery team can follow the conversation.
 
 ---
 
 ## Overview
 
-This page covers the AWS building blocks a product manager is most likely to hear about, explained without assuming an engineering background.
+This page covers the AWS building blocks that come up most often on delivery teams, explained without assuming an engineering background.
 
 ## The building blocks
 
@@ -32,10 +32,9 @@ This page covers the AWS building blocks a product manager is most likely to hea
 - **Shared responsibility:** AWS secures the cloud itself, and you secure what you put in it.
 - **Pay for what you use:** a design choice is also a cost choice.
 
-## Questions a PM can ask
+## Questions worth asking
 
 1. What happens to users if this service goes down?
 2. How does the cost change if usage grows ten times?
 3. Where is customer data stored, and who can access it?
 
-<!-- Kashish: add your AWS learnings, notes and documents below this line -->
