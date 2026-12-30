@@ -29,7 +29,7 @@ flowchart LR
 | **Redemption** | Turns points into rewards, the moment members feel the value |
 | **Partners** | Let members earn and redeem in more places |
 
-## What a PM watches
+## What to watch
 
 - **Active members**, not only sign-ups
 - **Redemption rate**, because members who never redeem rarely feel the benefit
