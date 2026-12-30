@@ -4,7 +4,7 @@
 
 **Domain** · Payment flows and platforms
 
-> **In one line:** A payment looks like one tap to the customer, but several parties have to agree within seconds. This page explains how it works and what a product manager should watch.
+> **In one line:** A payment looks like one tap to the customer, but several parties have to agree within seconds. This page explains how it works and what to watch.
 
 ---
 
