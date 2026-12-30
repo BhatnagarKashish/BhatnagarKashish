@@ -36,4 +36,6 @@ flowchart LR
 - **Repeat purchase rate** compared with non-members
 - **Points liability**, the cost of points issued but not yet used
 
-<!-- Kashish: add your loyalty work, learnings and documents below this line -->
+## Where I have worked on this
+
+I led cross-functional delivery of a hotel loyalty reimbursement and billing platform as it moved from mainframe (DB2) to AWS, with a 25-person onshore/offshore team. The platform supports ~10,000 properties and 200M+ loyalty members. [More on my profile](https://github.com/BhatnagarKashish#enterprise-delivery).
