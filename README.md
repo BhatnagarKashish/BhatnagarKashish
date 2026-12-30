@@ -13,27 +13,27 @@
   <img src="assets/about.svg?v=2" width="100%" alt="Kashish Bhatnagar: Program Manager, currently Product Master at HashedIn by Deloitte. Domains: hospitality, payments and HR technology."/>
 </p>
 
-I'm a technical program and product delivery professional with **7 years of experience** across hospitality, payments, financial services and HR technology. As a **Product Master at HashedIn by Deloitte**, I turn client requirements into delivery-ready epics and user stories, and coordinate engineering, QA, data and architecture teams through to release.
+I work in technical program and product delivery, with **7 years of experience** on enterprise platforms in hospitality, payments, financial services and HR technology. I'm currently a **Product Master at HashedIn by Deloitte**, where I translate client requirements into epics, user stories and acceptance criteria, and coordinate engineering, QA, data and architecture teams. I also have a working knowledge of AWS, APIs and microservices.
 
 ## Enterprise Delivery
 
 <p align="center">
-  <img src="assets/impact.svg" width="100%" alt="25-person onshore/offshore team; around 10,000 hotel properties supported; platform uptime from 95% to 99.9%; 3x faster payment processing"/>
+  <img src="assets/impact.svg?v=2" width="100%" alt="Scale of the programs: 25-person team, around 10,000 hotel properties supported, 10+ partner services, 7-module recruitment platform"/>
 </p>
 
 ### Hotel loyalty platform: reimbursement and billing
 
 - Led cross-functional delivery of a modernization from mainframe (DB2) to AWS, including automated invoice generation, with a 25-person onshore/offshore team. The platform supports ~10,000 properties and 200M+ loyalty members.
 - Coordinated requirements and integrations across 10+ upstream partner services and 5+ downstream systems.
-- Maintained RAID logs, tracked risks and blockers to owners, and prepared status updates for leadership.
-- Contributed to lower platform latency and an uptime improvement from 95% to 99.9%.
+- Maintained program RAID logs, identified risks and blockers, assigned follow-up owners, and prepared status updates for leadership.
+- Contributed to delivery outcomes that included lower latency and uptime moving from 95% to 99.9% after the modernization.
 
 ### Payment platform modernization: Fortune 100 P&C insurer
 
 - Worked with US-based stakeholders to clarify legacy requirements and break them into epics, stories and acceptance criteria.
 - Supported delivery of a decoupled AWS Lambda API layer with Okta-based auth and DynamoDB caching, enabling 3x faster payment processing.
 - Coordinated a 10-person engineering and QA team, tracking milestones, risks and 90% SLA adherence.
-- Contributed to ~35% fewer payment failures and a 50%+ improvement in payment-service availability.
+- Contributed to program outcomes reported as approximately 35% fewer payment failures and a 50%+ improvement in payment-service availability.
 
 ### Recruitment automation platform: HR tech, 0 to 1
 
@@ -41,7 +41,7 @@ I'm a technical program and product delivery professional with **7 years of expe
 - Delivered 7 modules that replaced Excel-and-email hiring workflows and removed ~12 manual handoffs.
 - Coordinated UAT and feedback cycles, reducing post-launch defects by ~45% and reaching 100% adoption within 4 weeks of launch.
 
-<sub>This is client work, so client names and code are not shared here.</sub>
+<sub>These were team efforts on client programs. Client names and code are not shared here.</sub>
 
 ## Projects & Case Studies
 
@@ -63,12 +63,12 @@ Independent and academic work. Click any card for the full write-up.
 </table>
 
 **Domain notes:** [Loyalty](https://github.com/BhatnagarKashish/BhatnagarKashish/tree/main/projects/loyalty) · [Payments](https://github.com/BhatnagarKashish/BhatnagarKashish/tree/main/projects/payments) · [Insurance](https://github.com/BhatnagarKashish/BhatnagarKashish/tree/main/projects/insurance)<br>
-**Learning notes:** [AWS for product managers](https://github.com/BhatnagarKashish/BhatnagarKashish/tree/main/projects/aws-key-learnings) · [Technical concepts for product work](https://github.com/BhatnagarKashish/BhatnagarKashish/tree/main/projects/technical-product-learnings)
+**Learning notes:** [AWS basics](https://github.com/BhatnagarKashish/BhatnagarKashish/tree/main/projects/aws-key-learnings) · [Technical concepts for product work](https://github.com/BhatnagarKashish/BhatnagarKashish/tree/main/projects/technical-product-learnings)
 
 ## Certifications
 
 <p align="center">
-  <img src="assets/certifications.svg" width="100%" alt="Certifications: Professional Scrum Product Owner I and II (Scrum.org); SAFe Product Owner / Product Manager (Scaled Agile); Product Management (Product Space); AI Product Manager (Codebasics); AWS Certified Solutions Architect and AWS Certified Cloud Practitioner (Amazon Web Services)"/>
+  <img src="assets/certifications.svg?v=2" width="100%" alt="Certifications: Professional Scrum Product Owner I and II (Scrum.org); SAFe 6.0 POPM (Scaled Agile); AWS Certified Solutions Architect and AWS Certified Cloud Practitioner (Amazon Web Services)"/>
 </p>
 
 ## Toolkit
@@ -83,7 +83,7 @@ Independent and academic work. Click any card for the full write-up.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Technology-30363d?style=flat-square" alt="Technology"/>&nbsp;
+  <img src="https://img.shields.io/badge/Working%20knowledge-30363d?style=flat-square" alt="Working knowledge"/>&nbsp;
   <img src="https://img.shields.io/badge/AWS-161b22?style=flat-square" alt="AWS"/>
   <img src="https://img.shields.io/badge/AWS%20Lambda-161b22?style=flat-square" alt="AWS Lambda"/>
   <img src="https://img.shields.io/badge/DynamoDB-161b22?style=flat-square" alt="DynamoDB"/>
