@@ -31,7 +31,7 @@ flowchart LR
 | **Renewal** | Continuing the cover | Early notice of any change in price |
 | **Claim** | Asking the insurer to pay | Status updates and a clear next step |
 
-## What a PM watches
+## What to watch
 
 - **Quote-to-policy conversion**, and where people drop out
 - **Renewal rate**, the clearest sign of long-term trust
