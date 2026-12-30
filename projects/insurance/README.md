@@ -38,4 +38,6 @@ flowchart LR
 - **Claim turnaround time**, the moment the promise is tested
 - **Loss ratio**, the share of premiums paid out in claims
 
-<!-- Kashish: add your insurance work, learnings and documents below this line -->
+## Where I have worked on this
+
+My insurance work is on the payments side: coordinating the modernization of a legacy payment platform for a Fortune 100 P&C insurer. [More on my profile](https://github.com/BhatnagarKashish#enterprise-delivery).
